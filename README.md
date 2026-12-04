@@ -1,1 +1,3 @@
-# swifty-companion
+# swifty_companion
+
+A new Flutter project.
