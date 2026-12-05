@@ -2,6 +2,8 @@ import '../models/user.dart';
 
 abstract class UserRepository {
   Future<User> fetchUser(String login);
+
+  Future<String> accessToken();
 }
 
 sealed class UserFetchException implements Exception {

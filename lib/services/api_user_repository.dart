@@ -70,6 +70,9 @@ class ApiUserRepository implements UserRepository {
     _expiresAt = null;
   }
 
+  @override
+  Future<String> accessToken() => _validToken();
+
   Future<String> _validToken() {
     if (_tokenIsValid) return Future.value(_token!);
     return _pendingToken ??= _requestToken().whenComplete(
